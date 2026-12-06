@@ -11,7 +11,7 @@ Serbia, Novi Sad, [poke](https://www.linkedin.com/in/nickkovalsky/) to catch up!
 
 ---
 
-### DrawnUI for .NET, Rust and React
+### DrawnUI for .NET, React or Rust
 
 <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start;">
 
